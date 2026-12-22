@@ -8,7 +8,7 @@
 
 <h2 align="center">About Me</h2>
 <p align="center">
-I build backends that hold up in production. As a B.Tech AI & ML student at SRM Institute of Science and Technology (CGPA 9.2) and a Backend Developer Intern at Mapping Digiworld, I ship REST APIs with Django and DRF for live, client-facing platforms — designing database schemas, tightening response times, and taking features from idea to deployment. From RFID-based healthcare systems to ESP32-powered smart hardware, I like problems where software meets the real world, and I lean on AI-assisted engineering to move fast without cutting corners.
+I build backends that hold up in production. As a B.Tech AI & ML student at SRM Institute of Science and Technology (CGPA 9.6) and a Backend Developer Intern at Mapping Digiworld, I ship REST APIs with Django and DRF for live, client-facing platforms — designing database schemas, tightening response times, and taking features from idea to deployment. From RFID-based healthcare systems to ESP32-powered smart hardware, I like problems where software meets the real world, and I lean on AI-assisted engineering to move fast without cutting corners.
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=3&section=header"/>
